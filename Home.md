@@ -34,7 +34,7 @@ Welcome to the GestionnaireDownload wiki!
 
 ##3. alimentation bdd
  - serie:
-  * ajouter de nouvelle series via fichier json (fichier suprimer apres utilisation)
+  * ajouter de nouvelle series -> fichier qr html
   * mettre a non l indicateur encours de tout les episodes
   * si date maj web > 30 jours
   * -si derniere airdate < 300 jours
