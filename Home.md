@@ -16,11 +16,11 @@ Welcome to the GestionnaireDownload wiki!
   * date maj web
 
  - episodes
-  * airdate
   * serie
   * num saison
   * num episodes
   * nom
+  * airdate
   * encours (o/n)
   * timestamp completer
   * chemin complet
